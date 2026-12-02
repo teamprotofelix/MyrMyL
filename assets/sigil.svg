@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="MyrMyL sigil">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#fff4c8"/>
+      <stop offset="35%" stop-color="#d3a2ff"/>
+      <stop offset="100%" stop-color="#3c1a66"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="24" fill="#12081f"/>
+  <circle cx="64" cy="64" r="40" fill="none" stroke="url(#g)" stroke-width="3.2"/>
+  <circle cx="64" cy="64" r="21" fill="none" stroke="#ffe4a3" stroke-width="2" opacity=".92"/>
+  <path d="M64 14v100M14 64h100" stroke="#e8b8ff" stroke-opacity=".5" stroke-width="1.5"/>
+  <path d="M64 22 84 64 64 106 44 64 64 22Z" fill="none" stroke="#ffe4a3" stroke-width="2.3"/>
+  <path d="M64 30c8 10 8 18 0 26-8-8-8-16 0-26Zm0 42c8 10 8 18 0 26-8-8-8-16 0-26Z" fill="url(#g)"/>
+  <circle cx="64" cy="64" r="6" fill="#fff2c0"/>
+</svg>
