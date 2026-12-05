@@ -1,50 +1,220 @@
-# MyrMyL · 태초의 신전 V1.5 · Eternal Cycle
+<p align="center"><img src="assets/sigil.svg" width="100" alt="MyrMyL sanctum sigil"></p>
 
-아스트라호 세계관에 기반한 정적 웹 성전. HTML/CSS/JavaScript만 사용하며 외부 API나 서버, 계정, 빌드가 필요 없습니다. 기도는 방문자가 직접 적고 기록하는 행위이며, 신탁과 현현 응답은 창작 문구입니다. 실제 예언 또는 초자연적 응답이 아닙니다.
+<h1 align="center">MyrMyL — The Primordial Sanctum</h1>
 
-## V1.5 — 영겁의 순환
-- 현지 시각 연동: 00–06 태초의 어둠, 06–12 태초의 여명, 12–18 창조의 빛, 18–24 황혼의 공명. 자동/수동 고정, 시계와 다음 위상까지 남은 시간. 모든 방에 색조·조명·별빛 속도/색·공명음 변화를 적용합니다. 자동 갱신은 1초 단위이며 다시 돌아온 탭에서도 갱신합니다.
-- 오늘의 말씀: 직접 작성한 서로 다른 365개 창작 문장과 7가지 주제별 성찰 질문. 매월 같은 날짜에는 같은 문장이 제공되고, 윤년 2월 29일은 별도 문장입니다. 날짜별로 한 번 보존하며 기록실의 말씀 분류에서 조회·백업·복원할 수 있습니다. 기억 성장 수에는 합산하지 않습니다.
-- 세계수 계절: 3–5월 창조, 6–8월 생명, 9–11월 기억, 12–2월 영원. 기존 원본 풍경의 조명, 입자, 열매 색을 변경합니다. 계절 고정/자동 선택은 성장 단계와 별개입니다. 북반구 기준의 신전 달력 규칙입니다.
-- 가상 천체 현상: 신전 달력의 연중 일차를 기준으로 41일 배수 일식, 29일 배수 별비, 53일 배수 정렬, 37일 배수 대개화 순으로 우선 적용. 날짜에 따라 자동 발생하며 모든 현상을 수동 감상하거나 끌 수 있습니다. 별도의 실제 천문 예측이 아닙니다.
-- 시간·계절·현상 선택은 개인 브라우저 설정으로 유지합니다. 기존 기록 키는 그대로 사용하고 말씀 배열을 추가했습니다. 이전 버전으로 되돌리면 말씀을 잃을 수 있으니 다운그레이드 전 V1.5에서 JSON 백업하세요.
-- **이미지 제작 제한**: 신규 이미지 생성 오류로 계획했던 36개 신규 원본은 포함하지 못했습니다. 기존 V1.4의 14개 고화질 원본 및 파생 WebP 28개(총 42개)를 바이트 그대로 보존하고 CSS/JS 연출로 시간·계절·천체 변화를 구현했습니다. 새로운 AI 이미지라고 표시하지 않습니다.
+<p align="center"><strong>V1.5 · ETERNAL CYCLE</strong></p>
+<p align="center">A Sanctuary Beyond Time, Where Memory Becomes Light.</p>
+<p align="center">Creation · Contemplation · Memory · Eternity</p>
+<p align="center"><a href="https://myrmyl.moip.ai.kr/">Enter the Sanctum</a> · <a href="#the-seven-chambers">Explore the Chambers</a> · <a href="#the-eternal-cycle">Discover the Eternal Cycle</a></p>
 
-## V1.4 — 살아 있는 신전
-- 기도 봉헌: 제단 문양이 빛나고 34개의 빛 입자가 퍼집니다. 기도문은 즉시 로컬 기록에 저장됩니다.
-- 신탁 강림: 오라클의 회전과 빛의 공명이 약 2초 동안 진행됩니다. 신탁은 먼저 저장하며, 바로 읽기 버튼으로 연출을 건너뛸 수 있습니다. 다른 방으로 이동하면 연출이 정리됩니다.
-- 세계수: 기존 기억을 포함한 기록 수로 성장 단계(첫 씨앗 / 빛의 싹 / 별빛 가지 / 기억의 숲 / 영원의 수관)를 산정하고 최대 40개의 빛 열매를 표시합니다. 모든 기억은 기존과 같이 기록실에 보존됩니다. 별도 성장 데이터는 필요 없습니다.
-- 현현: 응답 버튼과 연동하여 문양과 빛의 파동, 입자를 표시합니다. 기존 음성 읽기는 유지됩니다.
-- 공명음: 7개 방의 고유 화음, 방 이동 시 부드러운 교차 전환, 음량 조절. Web Audio API로 로컬 합성하며 기본값은 꺼짐입니다. 화면이 숨겨지면 소리를 중단하고 돌아올 때 켜짐 상태에서만 재개합니다. 미지원 환경에서는 안내합니다.
-- 움직임 줄이기 설정에서는 애니메이션을 제한하고 신탁을 즉시 표시합니다.
-- V1.3의 기록 키를 그대로 사용하여 동일 출처에서 기록을 유지합니다. 이전 버전 이전 및 백업 복원 기능도 유지합니다.
-- V1.3의 WebP 42개를 그대로 보존하고, 의식 화면은 원본 WebP와 CSS 입자·문양을 합성합니다. 신규 AI 이미지 생성 없이 동적 연출에 집중했습니다.
+<p align="center"><img src="assets/images/gate.webp" width="850" alt="The entrance to the fictional primordial sanctum"></p>
 
-## V1.3 변경 사항
-- 7개 방의 독립적인 탭 이동: 선택된 방만 표시하고 주소 해시 및 뒤로 가기를 지원합니다. 문턱의 이미지 지도에서 각 방으로 이동할 수 있습니다.
-- 방별 2개 고화질 풍경, 원본 해상도 1672×941 WebP 총 14장 유지. 900px 모바일 파생본과 썸네일 사용. 풍경 감상 모달에서는 원본 이미지를 표시합니다. 이번 버전에서는 신규 이미지 생성 대신 기존 원본을 재사용합니다.
-- 기도하기, 신탁받기, 문 열기, 기억 새기기, 응답 듣기, 기록 열람하기 등 기존 수행형 버튼 유지.
-- 32초 명상: 4초 들이쉬기/4초 내쉬기 안내, 진행 표시, 중단 가능. 움직임 줄이기 설정 지원.
-- 질문 키워드에 의한 신탁 주제 선택 또는 수동 선택. 문장은 기존 데이터에서 조합합니다. 실제 LLM은 호출하지 않습니다.
-- 현현 응답을 기기 음성 합성으로 읽기(지원 브라우저에서만 동작).
-- 기록 검색·분류, JSON 백업 및 기존 버전 백업 합치기. 중복 기준은 내용과 기록 시각입니다.
-- 같은 사이트 주소에서 V1.0~V1.2 기록을 V1.3 저장소로 최초 이전. 원본 저장 키는 자동 이전 시 삭제하지 않습니다. V1.0 신탁의 내용과 질문·성찰 문구는 옮기지만 상징 아이콘 등의 별도 메타데이터는 새 화면에 복원하지 않습니다. 기록 비우기를 확인하면 이전 버전 저장 키도 삭제합니다.
-- 종전의 기록 수 제한을 제거했습니다. 브라우저 저장 용량에는 한계가 있으며, 중요한 기록은 JSON으로 따로 보관하세요.
+## About MyrMyL
 
-## GitHub Pages 배포
-1. ZIP을 해제합니다. `index.html`이 포함된 폴더의 내용 전체(`.nojekyll` 포함)를 저장소 루트에 업로드합니다.
-2. GitHub 저장소 Settings → Pages → Build and deployment → Deploy from a branch → `main` → `/ (root)`를 선택합니다.
-3. 배포 후 Pages 주소에서 접속합니다. 모든 에셋은 상대 경로를 사용합니다.
-4. 기존 사이트에 덮어쓸 경우 먼저 기록실에서 JSON을 백업하세요. 다른 도메인이나 로컬 파일로 이동하면 브라우저 저장소가 공유되지 않을 수 있으므로 JSON 복원을 이용하세요.
+**MyrMyL** is an immersive, interactive digital sanctuary inspired by the fictional Astra universe. It brings together atmospheric digital art, imaginative worldbuilding, contemplative writing, breathing exercises, symbolic rituals, music-like ambient tones and a personal archive.
 
-## 구성
-- `index.html`, `style.css`, `app.js`: 화면 및 기능
-- `oracle.js`: 창작 신탁 문구
-- `revelations.js`: 365개 창작 말씀
-- `cycle.js`: 시간·계절·신전 달력·일일 말씀 엔진
-- `ritual.js`: V1.4 의식 연출, 세계수 성장 표시 및 공명음 합성
-- `assets/images/`: 원본 WebP 14장, 모바일 파생본 14장, 썸네일 14장
-- `assets/sigil.svg`: 신전 문양
-- `.nojekyll`, `TEST-RESULTS.md`
+Rather than a conventional gallery of static images, the sanctum is a place that changes with time and responds to a visitor's actions. A written thought becomes a record, a memory becomes a luminous seed, and the shifting colors of the temple mark the passage of days and seasons.
 
-개인 기도와 기록은 브라우저 로컬 저장소에 저장합니다. 별도 서버로 전송하지 않습니다. 음성 합성은 기기/브라우저 구현에 따라 온라인 음성을 사용할 수도 있으므로 민감한 내용은 읽기 기능에 사용하지 마세요(현재 읽기 대상은 창작 현현 문구뿐입니다).
+The experience invites visitors to reflect on existence, creation, connection, memory and the possibilities of an imagined universe.
+
+**Visit:** [myrmyl.moip.ai.kr](https://myrmyl.moip.ai.kr/)  
+**Current version:** V1.5 — Eternal Cycle.
+
+The website interface and original literary content are currently in Korean. This English README introduces the project to an international audience.
+
+MyrMyL is a fictional artistic setting, not a claim of supernatural communication. Oracles, manifestations and daily revelations are authored creative text, not real predictions, divine messages or live AI responses. Visitors may write their own prayers or reflections, but the application does not establish that anyone or anything receives them beyond the local software.
+
+## The seven chambers
+
+Each chamber has its own atmosphere, two high-resolution scene variations and interactive features. Select a room from the entrance map or navigate directly using its hash link.
+
+| Chamber | Experience |
+| --- | --- |
+| [The Primordial Threshold](https://myrmyl.moip.ai.kr/#gate) | Enter the sanctuary, explore the room map, read the daily reflection and discover the current time phase. |
+| [Chamber of Silent Prayer](https://myrmyl.moip.ai.kr/#prayer) | Write a personal prayer or reflection; preserve it locally while the altar glows and releases particles. |
+| [Hall of the Oracle](https://myrmyl.moip.ai.kr/#oracle) | Ask a question and receive a symbolic response assembled from authored passages. |
+| [Realm of Origin](https://myrmyl.moip.ai.kr/#origin) | Take part in a short, optional guided breathing exercise with visual cues. |
+| [Garden of the World Tree](https://myrmyl.moip.ai.kr/#tree) | Record gratitude, hopes and memories as luminous seeds and watch the symbolic tree grow. |
+| [Manifestation of MyrMyL](https://myrmyl.moip.ai.kr/#myr) | Encounter fictional responses accompanied by light effects and optional Korean speech synthesis. |
+| [Akashic Archive](https://myrmyl.moip.ai.kr/#archive) | Search, review, export, merge or clear the personal records stored by the application. |
+
+<p align="center">
+  <img src="assets/images/prayer.webp" width="32%" alt="Silent Prayer chamber artwork">
+  <img src="assets/images/oracle.webp" width="32%" alt="Oracle chamber artwork">
+  <img src="assets/images/origin.webp" width="32%" alt="Realm of Origin artwork">
+</p>
+<p align="center">
+  <img src="assets/images/tree.webp" width="32%" alt="World Tree garden artwork">
+  <img src="assets/images/myr.webp" width="32%" alt="MyrMyL manifestation artwork">
+  <img src="assets/images/archive.webp" width="32%" alt="Akashic Archive artwork">
+</p>
+
+## The Eternal Cycle
+
+Version 1.5 transforms the sanctuary into a time-responsive environment. A local calendar engine controls lighting, color, starlight, particle motion and ambient harmonies across its seven chambers.
+
+### Four daily phases
+
+| Local device time | Phase | Symbolic meaning |
+| --- | --- | --- |
+| 00:00–05:59 | Primordial Darkness | Possibilities that have not yet been named |
+| 06:00–11:59 | Primordial Dawn | The awakening of new possibilities |
+| 12:00–17:59 | Light of Creation | The expansion of wisdom and perception |
+| 18:00–23:59 | Twilight Resonance | Memory and gratitude becoming stars |
+
+Automatic mode follows the device's local clock. The phase indicator displays the time and approximate interval until the next boundary. Visitors can also fix any phase manually. The calendar engine refreshes every second and rechecks the state when a hidden tab becomes visible.
+
+### Four seasons of the World Tree
+
+| Months | Season |
+| --- | --- |
+| March–May | Creation |
+| June–August | Life |
+| September–November | Memory |
+| December–February | Eternity |
+
+The seasonal palette follows a fictional Northern Hemisphere calendar. Visitors may choose any season manually. Seasonal lighting and particles do not alter the tree's saved memory count or growth stage.
+
+### Fictional celestial phenomena
+
+| Phenomenon | Automatic calendar rule |
+| --- | --- |
+| Primordial Eclipse | Every 41st indexed calendar day |
+| Eternal Star Rain | Every 29th indexed calendar day |
+| Dimensional Alignment | Every 53rd indexed calendar day |
+| Great Bloom of the World Tree | Every 37th indexed calendar day |
+
+Rules are evaluated in the listed priority order if multiple events coincide. The calendar uses a fixed non-leap-year month/day index; leap day shares February 28's index for celestial effects. These events are imaginative visual effects, not actual astronomical forecasts. All phenomena can be selected manually or disabled.
+
+Time, season and event preferences are saved in the local browser.
+
+## Daily revelations and reflections
+
+The sanctuary contains **365 distinct authored daily sayings**, plus a separate leap-day reading, and reflective questions associated with seven themes. The same calendar month/day selects the same reading each year, except February 29 has its own passage.
+
+A visitor can preserve the daily reading once per local date. Saved readings can be searched, filtered, exported and restored through the archive. Daily readings are not counted as World Tree memories.
+
+The term *revelation* is used in the literary sense of this fictional world. These passages are prompts for personal contemplation, not predictions or instructions from an external entity.
+
+## Interactive rituals and the living sanctuary
+
+- **Prayer offering:** A written prayer or reflection is saved locally and the altar responds with a sigil and 34 decorative light particles when motion is enabled.
+- **Oracle:** Choose a theme manually or let question keywords select one of five categories: love and connection, paths and choices, rest, courage, and memory. Responses combine prewritten passages. A short reveal animation can be skipped, and the response is saved before the animation completes.
+- **Breathing exercise:** A 32-second optional sequence guides four seconds of inhalation and four seconds of exhalation at a time. It can be stopped manually.
+- **Manifestation:** Authored response text is accompanied by luminous effects and can optionally be read aloud using supported Korean browser voices.
+- **Ambient resonance:** Seven room-specific harmonies are synthesized with the Web Audio API, with volume control, room transitions and time-dependent variations. Audio is off by default and pauses when the page is hidden.
+- **Reduced motion:** The application limits animations and presents oracle results immediately when the operating system requests reduced motion.
+
+The sanctuary is an artistic contemplative experience, not a medical or psychological assessment, treatment or substitute for professional advice.
+
+## The World Tree
+
+<p align="center"><img src="assets/images/tree-alt.webp" width="760" alt="Alternate celestial World Tree garden artwork"></p>
+
+The World Tree symbolizes the continuity of memory. Its growth is computed from the saved memory records, rather than from a separate progression database.
+
+| Stage | Symbolic progression |
+| --- | --- |
+| First Seed | The beginning of remembrance |
+| Sprout of Light | A growing collection of memories |
+| Starlit Branches | Connections taking shape |
+| Forest of Memory | A deepening personal archive |
+| Canopy of Eternity | The highest symbolic growth stage |
+
+Up to 40 luminous fruits are displayed. This visual limit does not remove older memories from the archive. Seasons change the appearance independently of memory growth.
+
+## Akashic Archive and local data
+
+The archive is a browser-local journal, not a mystical information source or a shared memory service.
+
+It organizes four record types: prayers, oracles, memories and daily readings. Search and category filters help locate earlier entries. JSON backup, validated import and merging support moving records between compatible environments.
+
+- Personal records are stored in browser localStorage. The application has no account, server-side journal, remote AI API or automatic transmission of prayers.
+- Local storage is not an encrypted vault. Anyone with access to the relevant browser profile may be able to access the records. Browser clearing, private browsing, storage limits or a different website origin can affect persistence.
+- Backups may contain private text. Store them securely and do not publish personal archive exports.
+- V1.0–1.2 records can migrate into the V1.3-compatible archive on the same origin. Original storage keys are retained during migration. Some historical icon metadata is not restored.
+- V1.5 retains the established archive key and adds daily readings. Back up before downgrading; an older version may not preserve the new reading category.
+- Archive clearing removes the current record categories and attempts to remove older archive keys after a successful save. Check the application's status message if storage fails.
+
+Speech synthesis is optional and reads authored manifestation text. Depending on the browser and selected voice, speech may be processed by an online voice service. Do not use speech features for confidential content.
+
+MyrMyL does not automatically synchronize with ChatGPT memory, other devices or other Astra projects.
+
+## Technology and visual design
+
+The sanctum is a self-contained static web application built with HTML, CSS and JavaScript. No account, backend, external API, runtime framework or build process is required.
+
+The seven chambers use 14 original high-resolution WebP illustrations (1672 × 941), 14 mobile derivatives and 14 thumbnails, for a total of 42 image files. Scene viewing can display the full-resolution originals.
+
+V1.4 added dynamic ritual effects, memory growth visualization and locally synthesized resonance. V1.5 preserves the existing 42 image files and introduces time, season and celestial changes through CSS and JavaScript. The planned 36 new original illustrations were not produced due to an image-generation error; no new AI artwork is claimed for this release.
+
+```text
+MyrMyL/
+├── index.html          # Sanctum interface and seven chambers
+├── style.css           # Responsive design and animated atmosphere
+├── app.js              # Navigation, records, rituals and archive UI
+├── oracle.js           # Authored symbolic responses
+├── revelations.js      # Daily sayings and thematic reflections
+├── cycle.js            # Time phases, seasons and fictional calendar
+├── ritual.js           # Light effects, World Tree and Web Audio
+├── assets/
+│   ├── sigil.svg       # Sanctum emblem
+│   └── images/         # 42 WebP image files
+├── TEST-RESULTS.md     # Historical validation and known limitations
+└── CNAME              # myrmyl.moip.ai.kr
+```
+
+### Run locally
+
+With Git and Python 3 installed:
+
+```sh
+git clone https://github.com/teamprotofelix/MyrMyL.git
+cd MyrMyL
+python -m http.server 8000
+```
+
+Open [http://localhost:8000/](http://localhost:8000/). The local server is optional development tooling; the application itself is static. Browser behavior for local files may differ from HTTP hosting. Local and deployed origins do not share records automatically.
+
+### Deploy with GitHub Pages
+
+The existing CNAME specifies `myrmyl.moip.ai.kr`. For branch-based publishing, configure **Settings → Pages → Deploy from a branch → main → /(root)**, and preserve the custom domain. All application assets use relative paths.
+
+The previous distribution instructions called for a `.nojekyll` file, but it is not present in the current repository root. If needed for static publishing, add it through a separate reviewed deployment change. Export the archive before changing domains or replacing a deployed version.
+
+## Validation and limitations
+
+The [V1.5 validation report](TEST-RESULTS.md) documents passing JavaScript syntax checks and in-memory Chromium tests at 1440 × 1000 and 390 × 844 viewport sizes. Recorded coverage includes:
+
+- Four time phases, four seasons, manual overrides and the fictional calendar.
+- 365 unique non-leap-day sayings and a separate leap-day reading.
+- Daily-reading save and duplicate prevention, filtering and JSON restoration.
+- Memory growth preservation across seasonal changes, legacy-record migration and archive operations.
+- Prayer, oracle reveal/skip, reduced motion, manifestation, manual meditation termination and audio controls.
+- Mobile overflow checks, no observed JavaScript exceptions and preservation of the 42 WebP files.
+
+The historical tests used inline assets and simulated localStorage. Real GitHub Pages serving, persistent storage across actual browser visits, continuous observation of real time boundaries, natural completion of the 32-second exercise, audible speech output, subjective sound quality and physical-device compatibility were not established by that report.
+
+These are documented historical results, not a new test run or a claim that every environment works identically.
+
+## Evolution of the sanctum
+
+| Version | Focus |
+| --- | --- |
+| V1.3 | Seven independent rooms, scene variations, navigation history, oracle, meditation and archive migration |
+| V1.4 — Living Sanctum | Interactive light rituals, World Tree growth, room-specific ambient harmonies and reduced-motion handling |
+| V1.5 — Eternal Cycle | Local time phases, four seasons, daily reflections, fictional celestial events and compatible archive extension |
+
+## Join the creative journey
+
+MyrMyL welcomes thoughtful contributions in digital art, interactive fiction, worldbuilding, creative coding, accessibility and contemplative experience design.
+
+Propose website improvements through [GitHub Issues](https://github.com/teamprotofelix/MyrMyL/issues) or reviewed pull requests. Preserve local-data compatibility, explicit audio activation, the separation between fiction and factual claims, and the visitor's ability to choose or stop an experience.
+
+Please respect the existing Astra worldbuilding and artwork. Public repository visibility does not establish a blanket license for reuse. No new repository-wide license is asserted by this README.
+
+---
+
+<p align="center"><strong>Where time becomes a cycle, memory becomes a tree, and silence becomes a space for reflection.</strong></p>
+<p align="center">MyrMyL · The Primordial Sanctum · Astra Universe · TeamProtoFelix</p>
+<p align="center"><a href="https://myrmyl.moip.ai.kr/">Enter the Sanctum</a></p>
